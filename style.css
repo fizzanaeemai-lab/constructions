@@ -1,0 +1,389 @@
+.handwriting {
+    font-family: 'Dancing Script', cursive;
+}
+* {
+    box-sizing: border-box;
+
+}
+.searchInput{
+    display: none;
+}
+/* body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+    background-color: #cab1b5;
+
+} */
+
+.navbar {
+
+    background: #CCC;
+
+    padding-top: 0.2rem;
+    padding-bottom: 0.1rem;
+    font-size: 0.9rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+}
+/* #E67E22 */
+
+.navbar-brand {
+    font-size: 1rem;
+}
+
+.navbar-toggler {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.8rem;
+}
+
+@media (max-width: 991px) {
+    .navbar-collapse {
+        text-align: center;
+    }
+
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: black;
+  color: white;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+}
+
+.logo {
+  color: orange;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.search-box {
+  padding: 6px 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 60px;
+  min-height: 90vh;
+}
+
+.hero-text {
+  max-width: 50%;
+}
+
+.hero-text h1 {
+  font-size: 60px;
+  line-height: 1.2;
+}
+
+.hero-text p {
+  margin: 20px 0;
+  color: #ccc;
+}
+
+.btn {
+  background: orange;
+  border: none;
+  padding: 12px 25px;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.btn:hover {
+  background: darkorange;
+}
+
+/* IMAGE */
+.hero-img img {
+  width: 350px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px){
+  .hero{
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text{
+    max-width: 100%;
+  }
+
+  .hero-text h1{
+    font-size: 40px;
+  }
+
+  .hero-img img{
+    margin-top: 30px;
+    width: 250px;
+  }
+}
+/* 
+.Malai img {
+  height: 550px;
+  width: 800px;
+}
+
+.Malai {
+  margin-top: 50px;
+  background-color: #161a1d;
+}
+
+.food-img {
+  width: 700px;
+  height: 500px;
+  margin-bottom: 15px;
+}
+
+.text-area {
+  display: block;
+  margin-top: 10px;
+  background-color: #161a1d;
+}
+
+.restaurant {
+  color: #ed1c24;
+  font-weight: bold;
+  font-size: 20px;
+  display: block;
+  font-family: "Apercu";
+  letter-spacing: 0.48em;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 20px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  background-color: #161a1d;
+  text-align: center;
+}
+
+.discover {
+  color: white;
+  font-size: 40px;
+  display: block;
+  font-weight: 900;
+  font-family: "Butler";
+  font-style: normal;
+  line-height: 54px;
+  background-color: #161a1d;
+  text-align: center;
+}
+
+p {
+  font-family: "Apercu";
+  font-style: normal;
+  font-weight: 400px;
+  font-size: 18px;
+  line-height: 35px;
+  margin: 24px 0px 38px;
+  letter-spacing: 0.15em;
+  color: rgba(255, 255, 255, 0.7);
+  background-color: #161a1d;
+  text-align: justify;
+}
+
+.fizza {
+  color: whitesmoke;
+  background-color: #0f1111;
+}
+
+.butti {
+  color: #fff;
+  background-color: #0f1111;
+  border: white;
+  border: 2px;
+  border: #fff;
+}
+
+.deals img {
+  height: 300px;
+  width: 450px;
+  position: static;
+  font-family: inter;
+  letter-spacing: -0.25px;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+ */
+
+ .Malai {
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 25px;
+  padding: 20px;
+  margin-top: 30px;
+  background-color: #161a1d;
+}
+
+.Malai img {
+  height: 550px;
+  width: 800px;
+}
+
+.food-img {
+  width: 700px;
+  height: 500px;
+  
+}
+
+.text-area {
+  display: block;
+  margin-top: 10px;
+  background-color: #161a1d;
+}
+
+.restaurant {
+  color: #ed1c24;
+  font-weight: bold;
+  font-size: 20px;
+  display: block;
+  font-family: "Apercu";
+  letter-spacing: 0.48em;
+  font-style: normal;
+  line-height: 20px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  background-color: #161a1d;
+  text-align: center;
+}
+
+.month {
+  color: white;
+  font-size: 40px;
+  display: block;
+  font-weight: 900;
+  font-family: "Butler";
+  font-style: none;
+  line-height: 54px;
+  background-color: #161a1d;
+}
+
+p {
+  font-family: "Apercu";
+  font-style: normal;
+  font-weight: 400px;
+  font-size: 18px;
+  line-height: 35px;
+  margin: 24px 0px 38px;
+  letter-spacing: 0.15em;
+  color: rgba(255, 255, 255, 0.7);
+  background-color: #161a1d;
+  text-align: justify;
+}
+
+.butti {
+   border-radius:  34px;
+    height: 70px;
+    width: 190px;
+    font-size: 22px;
+    text-transform: capitalize;
+    background-color:#ed1c24;
+    border: none;
+    color: white;
+
+}
+
+.products {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      padding: 40px 20px;
+    }
+    .product-card {
+      background: #111;
+      padding: 15px;
+      border-radius: 12px;
+      width: 220px;
+    }
+    .product-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: contain;
+    }
+    .price {
+      color: #ffcc00;
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+    .add-to-cart {
+      background: #ff9900;
+      color: black;
+      border: none;
+      padding: 12px 20px;
+      margin-top: 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .cart-count {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background: #ff9900;
+      color: black;
+      padding: 8px 15px;
+      border-radius: 50%;
+      font-weight: bold;
+    }
+    .footer-link {
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-link:hover {
+    color: #00bfff;
+    text-decoration: underline;
+}
+
+footer {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.foot {
+    background: #ccc;
+    background: linear-gradient(90deg, rgb(50, 19, 163) 0%, rgb(141, 236, 207) 50%);
+
+    padding: 20px 0;
+}
+
+.basi{
+  color: white;
+      background: linear-gradient(90deg, rgb(48, 163, 19) 0%, rgb(142, 141, 236) 50%);
+
+}

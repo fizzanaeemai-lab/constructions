@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-wxM0nB+cYcX2dq0GwMkfHfqx+yrpYVvFxhP7pjZtnRn2/xU8Nf3vDc5VZVnSxDyyhU5Ltx0hehXK6M2hNfVOnA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+
+
+    <nav class="navbar navbar-expand-lg bg-body-dark fixed-top">
+        <div class="container-fluid">
+            <div class="d-flex align-items-center">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzVK7_5B8IU5wkZELcacjCXg5fh5V4gIiFSw&s"
+                    width="60" height="60" class="me-3 rounded">
+                <a class="navbar-brand fs-1 fw-bold" href="#">
+                    <h1 class="handwriting">Perfume Shop</h1>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+
+            </div>
+
+
+            <div class="ms-auto d-flex gap-3">
+
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 fw-semibold">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item fw-semibold">
+                        <a class="nav-link" href="shop.html">Shop</a>
+                    </li>
+                    <li class="nav-item fw-semibold">
+                        <a style="text-align: center;" class="nav-link" href="about.html">About Us</a>
+                    </li>
+
+                <input id="searchInput" class="form-control mb-3 searchInput" placeholder="" />  
+
+
+            </div>
+        </div>
+    </nav>
+    <section class="hero">
+        <div class="hero-text">
+            <h1 class="handwriting">
+                Elevate Your Spirit with <br>
+                Victory Scented <br>
+                Fragrances!
+            </h1>
+
+            <p class="handwriting">
+                Shop now and embrace the sweet smell of victory with Perfume shop.
+            </p>
+
+            <button style="color: #E67E22; color: white;" class="btn">Shop Now</button>
+        </div>
+
+        <div class="hero-img">
+            <img src="https://milestone-4-ecomerce-api.vercel.app/1perfume.png" alt="Perfume">
+        </div>
+    </section>
+
+    <div style="text-align: center; background-image: url(https://milestone-4-ecomerce-api.vercel.app/_next/image?url=%2Fwelcome.png&w=3840&q=75);"
+        class="back">
+        <h1 class="handwriting">
+            WELCOME<br>
+            TO <br>
+            OUR SHOP!🤗
+        </h1>
+        <br>
+
+        <p style="text-align: center; justify-content: center;" class="handwriting">
+            Welcome to Perfumes, where the spirit of victory and <br>
+            triumph come alive through scents that empower and inspire. Our curated collection,<br>
+            aptly named "Victory Scented," is a celebration of success and elegance, designed to unleash your <br>
+            victorious essence. Indulge in the sweet taste of triumph with captivating fragrances that tell the<br>
+            tale of your achievements. At Local Face, we believe that every victory deserves a signature scent, and<br>
+            we are dedicated to providing unforgettable fragrances that elevate your spirit and empower your journey.
+
+        </p>
+        <br><br>
+    </div>
+        <div class="Malai">
+        <img class="food" src="https://milestone-4-ecomerce-api.vercel.app/value.png"
+            alt="Malai boti">
+        <div class="text-area">
+            <span class=" handwriting restaurant">OUR VALUES</span>
+            <span style="font-size: larger;" class="handwriting discover">At Local Face, 
+                our perfume retail store is built on a foundation of passion and authenticity.
+                 We believe in celebrating the individuality of every customer, providing a 
+                 diverse collection of scents that resonate with their unique personality 
+                 and style. Our dedicated team of fragrance enthusiasts is committed to 
+                 creating a welcoming and inclusive environment, where connections are forged,
+                  and inspiration thrives.<br><br>
+                  Embracing sustainability and continuous learning, Local Face strives to be
+                   more than just a shopping destination: we are a community that inspires and 
+                   empowers individuals on their fragrance journey.<br><br>
+                   our perfume retail store is built on a foundation of passion and authenticity.
+                 We believe in celebrating the individuality of every customer, providing a 
+                 diverse collection of scents that resonate with their unique personality 
+                 and style. Our dedicated team of fragrance enthusiasts is committed to 
+                 creating a welcoming and inclusive environment, where connections are forged,
+                  and inspiration thrives.<br><br>
+                  I think you like our perfumes! 
+
+
+
+</p>
+            
+        </div>
+    </div>
+    <br>
+
+<h1 class="handwriting" style="color:#ff9900; text-align: center;">Best Selling Products</h1>
+  
+  <div class="cart-count" id="cartCount">0</div>
+
+  <div class="products" id="productsContainer"></div>
+
+  <div class="collection">
+    <h1 class="handwriting" style="color:#ff9900; text-align: center;">Best Selling Products</h1>
+<img src="https://maazsafder.store/cdn/shop/files/sports1.png?v=1773256642&width=1200" width="440px">
+<img src="https://maazsafder.store/cdn/shop/files/BlushingRose1.jpg?v=1770811327&width=3840" width="440px">
+<img src="https://maazsafder.store/cdn/shop/files/WhatsApp_Image_2025-03-22_at_5.18.50_AM.jpg?v=1742683338&width=3840" width="440px"><br><br>
+<img src="https://maazsafder.store/cdn/shop/files/IMG_2013_1.jpg?v=1742315344&width=3840" width="440px">
+<img src="https://maazsafder.store/cdn/shop/files/PP1.png?v=1761072214&width=3840" width="440">
+<img src="https://maazsafder.store/cdn/shop/files/DD1.png?v=1761070469&width=3840" width="440px"><br><br>   
+<img src="https://maazsafder.store/cdn/shop/files/W1_NOTES.png?v=1763121450&width=3840" width="440px">
+<img src="https://maazsafder.store/cdn/shop/files/MAJESTIC_NOTES.png?v=1763121083&width=3840" width="440px">
+<img src="https://maazsafder.store/cdn/shop/files/M21.png?v=1758361804&width=1200" width="440px">
+   </div>
+   <div class="container-fluid">
+<footer class="bg-light text-dark pt-5 pb-3 mt-5 foot">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-md-4 mb-3">
+        <h5>About Us</h5>
+        <p class="basi">Our perfume shop offers stylish and long-lasting fragrances
+             for men and women. We provide high-quality perfumes .
+</p>
+      </div>
+
+      <div class="col-md-4 mb-3">
+        <h5>Quick Links</h5>
+        <ul class="list-unstyled text-dark">
+          <li><a href="#" class="footer-link text-dark">Home</a></li>
+          <li><a href="#" class="footer-link text-dark">Shop</a></li>
+          <li><a href="#" class="footer-link text-dark">About Us</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-4 mb-3">
+        <h5>Follow Us</h5>
+        <a href="https://www.facebook.com/" class="text-light me-2"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://x.com/" class="text-light me-2"><i class="fa-brands fa-twitter"></i></a>
+        <a href="https://www.instagram.com/" class="text-light me-2"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/feed/" class="text-light"><i class="fa-brands fa-linkedin"></i></a>
+      </div>
+
+    </div>
+
+    <hr class="bg-secondary">
+
+    <div class="text-center small">
+      &copy; 2026 Your Store. All rights reserved.
+    </div>
+  </div>
+</footer>
+</div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<script src="app.js"></script>
+</body>
+
+</html>
